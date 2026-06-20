@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">SecurityMonitor</string>
+    <string name="nav_incidents">Incidents</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_login">Login</string>
+    <string name="nav_incident_details">Incident details</string>
+
+    <string name="login_title">Mock authorization</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Login</string>
+    <string name="action_guest_mode">Continue as guest</string>
+    <string name="action_logout">Logout</string>
+    <string name="action_refresh">Refresh incidents</string>
+
+    <string name="mock_credentials_hint">Mock credentials: any username + password 123456</string>
+    <string name="working_as_guest">Guest mode enabled</string>
+    <string name="current_session_unknown">Current session: unknown</string>
+    <string name="current_session_template">Current session: %1$s (%2$s)</string>
+    <string name="profile_title">Analyst profile</string>
+    <string name="profile_username_default">Username: Guest</string>
+    <string name="profile_role_default">Role: GUEST</string>
+    <string name="profile_username_template">Username: %1$s</string>
+    <string name="profile_role_template">Role: %1$s</string>
+
+    <string name="access_guest">Guest mode: incident details are restricted.</string>
+    <string name="access_authorized">Authorized mode: full access.</string>
+    <string name="error_guest_details">Authorize to open incident details.</string>
+    <string name="sync_status_initial">Synchronization not started.</string>
+
+    <string name="incident_risk_template">Risk: %1$s</string>
+    <string name="incident_source_template">Source: %1$s</string>
+    <string name="incident_not_found">Incident not found.</string>
+    <string name="status_active">Status: Active</string>
+    <string name="status_resolved">Status: Resolved</string>
+    <string name="cd_incident_image">Incident preview image</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/incidentListFragment">
+
+    <fragment
+        android:id="@+id/incidentListFragment"
+        android:name="ru.mirea.nefimov.securitymonitor.ui.fragment.IncidentListFragment"
+        android:label="@string/nav_incidents">
+        <action
+            android:id="@+id/action_incidentListFragment_to_incidentDetailsFragment"
+            app:destination="@id/incidentDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/incidentDetailsFragment"
+        android:name="ru.mirea.nefimov.securitymonitor.ui.fragment.IncidentDetailsFragment"
+        android:label="@string/nav_incident_details">
+        <argument
+            android:name="incidentId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="ru.mirea.nefimov.securitymonitor.ui.fragment.ProfileFragment"
+        android:label="@string/nav_profile" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="ru.mirea.nefimov.securitymonitor.ui.fragment.LoginFragment"
+        android:label="@string/nav_login" />
+
+</navigation>
