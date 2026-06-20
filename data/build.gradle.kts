@@ -4,11 +4,7 @@ plugins {
 
 android {
     namespace = "ru.mirea.nefimov.securitymonitor.data"
-    compileSdk {
-        version = release(36) {
-            minorApiLevel = 1
-        }
-    }
+    compileSdk = 34
 
     defaultConfig {
         minSdk = 26
